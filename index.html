@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nicole Oligan | Full-Stack Web Developer Portfolio</title>
+  <meta name="description" content="Nicole Oligan — aspiring Full-Stack Web Developer and BSIT student at PHINMA University of Pangasinan. Projects, technical skills (React, JavaScript, PHP, Python, MySQL, Firebase), education, experience and contact." />
+  <meta name="keywords" content="Full-Stack Web Developer, Front-End, Back-End, React, JavaScript, HTML5, CSS3, PHP, Python, MySQL, Firebase, Supabase, Git, GitHub, Vite, Vercel" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="space-bg"></div>
+  <canvas id="stars"></canvas>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="navbar" id="navbar">
+    <span class="nav-indicator" id="navIndicator"></span>
+    <a href="#home" class="nav-link active" data-section="home">Home</a>
+    <a href="#about" class="nav-link" data-section="about">About</a>
+    <a href="#portfolio" class="nav-link" data-section="portfolio">Portfolio</a>
+    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- ===== Home / Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-title hero-in" style="--d:.1s">
+            <span class="line-1">Welcome to</span>
+            <span class="line-2">My Portfolio</span>
+          </h1>
+          <div class="typing hero-in" style="--d:.3s"><span id="typed"></span><span class="caret"></span></div>
+          <p class="hero-intro hero-in" style="--d:.45s" id="heroIntro"></p>
+          <div class="hero-actions hero-in" style="--d:.6s">
+            <a href="#portfolio" class="btn btn-primary">View Projects <span data-icon="arrowRight"></span></a>
+            <a href="#contact" class="btn btn-ghost">Contact Me <span data-icon="send"></span></a>
+          </div>
+          <div class="find-me hero-in" style="--d:.75s">
+            <span class="label">FIND ME</span>
+            <div class="find-me-icons" id="heroSocials" style="display:flex;gap:10px"></div>
+          </div>
+        </div>
+
+        <div class="hero-photo hero-in" style="--d:.4s">
+          <div class="frame">
+            <div class="frame-inner">
+              <img id="heroPhoto" src="assets/photo.jpg" alt="Profile photo" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal blur">About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-left reveal left">
+            <div class="about-hi">Hi, I'm</div>
+            <div class="about-name" id="aboutName"></div>
+            <p class="about-role" id="aboutRole"></p>
+            <a href="#contact" class="btn btn-primary"><span data-icon="file"></span> Contact Me</a>
+          </div>
+
+          <div class="about-photo reveal zoom" id="aboutPhotoWrap" style="--d:.15s">
+            <img id="aboutPhoto" src="assets/photo.jpg" alt="Profile photo" />
+          </div>
+
+          <div class="about-bio reveal right" style="--d:.3s">
+            <div id="aboutBio"></div>
+            <a href="#portfolio" class="btn btn-ghost blue"><span data-icon="code"></span> View Projects <span data-icon="arrowUpRight"></span></a>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-col reveal">
+            <h3>Education</h3>
+            <div class="timeline-list" id="educationList"></div>
+          </div>
+          <div class="timeline-col reveal" style="--d:.15s">
+            <h3>Experience</h3>
+            <div class="timeline-list" id="experienceList"></div>
+          </div>
+        </div>
+
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- ===== Portfolio ===== -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <h2 class="section-title reveal blur">Portfolio</h2>
+
+        <div class="tabs reveal" role="tablist" id="tabs">
+          <span class="tab-indicator" id="tabIndicator"></span>
+          <button class="tab active" role="tab" data-tab="projects"><span data-icon="code"></span> Projects</button>
+          <button class="tab" role="tab" data-tab="tech"><span data-icon="cpu"></span> Tech Stack</button>
+        </div>
+
+        <div class="tab-panel active" id="panel-projects">
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+        <div class="tab-panel" id="panel-tech">
+          <div class="tech-groups" id="techGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title contact-title reveal blur">Contact Me</h2>
+        <p class="contact-subtitle reveal">Open to Full-Stack Web Development opportunities, internships, and collaborations. Feel free to reach out through my contact details and social media accounts.</p>
+
+        <div class="contact-wrap">
+          <div class="glass-card profile-card reveal zoom">
+            <img class="profile-avatar" id="contactAvatar" src="assets/photo.jpg" alt="Nicole Oligan" />
+            <div class="profile-text">
+              <span class="profile-label">Personal Information</span>
+              <h3 class="profile-name" id="contactName">Nicole Oligan</h3>
+              <p class="profile-headline" id="contactHeadline">Aspiring Full-Stack Web Developer</p>
+              <p class="profile-meta"><span data-icon="graduation"></span> <span id="contactStatus">2nd Year BS Information Technology (BSIT) Student</span></p>
+              <p class="profile-meta"><span data-icon="school"></span> <span id="contactUniversity">PHINMA University of Pangasinan</span></p>
+            </div>
+          </div>
+
+          <span class="profile-label contact-label reveal">Contact Information</span>
+          <div class="contact-cards" id="contactCards"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><span class="prompt">&gt;_</span> <span id="footerBrand"></span></div>
+          <p class="footer-desc" id="footerDesc"></p>
+        </div>
+        <div>
+          <h5>NAVIGATION</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>CONNECT</h5>
+          <div class="footer-social" id="footerSocials"></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="copyright"></span>
+        <button class="to-top" id="toTop">Back to Top <span data-icon="arrowUp"></span></button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

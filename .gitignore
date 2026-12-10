@@ -1,0 +1,24 @@
+
+# Claude local configuration
+.claude/
+
+# Private environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies and build outputs
+node_modules/
+dist/
+build/
+
+# Windows and system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Exclude local and backup files
+assets/previous/

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset="1" stop-color="#05070e"/></linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef4444" stop-opacity=".55"/><stop offset="1" stop-color="#ef4444" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <g font-family="Inter,Segoe UI,sans-serif">
+    <rect x="0" y="0" width="1280" height="64" fill="#0e1322"/>
+    <circle cx="40" cy="32" r="12" fill="#ef4444"/>
+    <text x="64" y="40" fill="#fff" font-size="22" font-weight="800">CYBER DASH</text>
+    <rect x="1060" y="18" width="180" height="28" rx="14" fill="#1b2235"/>
+    <!-- three phone-like panels -->
+    <g>
+      <rect x="60" y="100" width="360" height="660" rx="22" fill="#0f1424" stroke="#262e45"/>
+      <text x="90" y="150" fill="#9aa3b8" font-size="18">Total Captured</text>
+      <text x="90" y="200" fill="#fff" font-size="46" font-weight="800">1,284</text>
+      <rect x="90" y="230" width="300" height="160" rx="14" fill="url(#r)"/>
+      <polyline points="90,370 140,330 190,345 240,290 290,310 340,260 390,280" fill="none" stroke="#ef4444" stroke-width="4"/>
+      <g fill="#1b2235"><rect x="90" y="420" width="300" height="60" rx="12"/><rect x="90" y="495" width="300" height="60" rx="12"/><rect x="90" y="570" width="300" height="60" rx="12"/><rect x="90" y="645" width="300" height="60" rx="12"/></g>
+      <g fill="#ef4444"><circle cx="118" cy="450" r="10"/><circle cx="118" cy="525" r="10"/></g><g fill="#22c55e"><circle cx="118" cy="600" r="10"/><circle cx="118" cy="675" r="10"/></g>
+    </g>
+    <g>
+      <rect x="460" y="100" width="360" height="660" rx="22" fill="#0f1424" stroke="#262e45"/>
+      <text x="490" y="150" fill="#fff" font-size="22" font-weight="700">Sessions</text>
+      <g fill="#1b2235"><rect x="490" y="180" width="300" height="90" rx="12"/><rect x="490" y="285" width="300" height="90" rx="12"/><rect x="490" y="390" width="300" height="90" rx="12"/><rect x="490" y="495" width="300" height="90" rx="12"/></g>
+      <g fill="#3a4360"><rect x="510" y="205" width="160" height="12" rx="6"/><rect x="510" y="310" width="200" height="12" rx="6"/><rect x="510" y="415" width="140" height="12" rx="6"/><rect x="510" y="520" width="180" height="12" rx="6"/></g>
+      <g fill="#262e45"><rect x="510" y="232" width="220" height="10" rx="5"/><rect x="510" y="337" width="180" height="10" rx="5"/><rect x="510" y="442" width="240" height="10" rx="5"/><rect x="510" y="547" width="160" height="10" rx="5"/></g>
+      <rect x="490" y="620" width="300" height="56" rx="12" fill="#ef4444"/>
+      <text x="580" y="656" fill="#fff" font-size="20" font-weight="700">Export Data</text>
+    </g>
+    <g>
+      <rect x="860" y="100" width="360" height="660" rx="22" fill="#0f1424" stroke="#262e45"/>
+      <text x="890" y="150" fill="#fff" font-size="22" font-weight="700">Threat Map</text>
+      <circle cx="1040" cy="320" r="120" fill="none" stroke="#262e45" stroke-width="2"/>
+      <circle cx="1040" cy="320" r="80" fill="none" stroke="#262e45" stroke-width="2"/>
+      <circle cx="1040" cy="320" r="40" fill="none" stroke="#ef4444" stroke-width="2"/>
+      <circle cx="1080" cy="280" r="7" fill="#ef4444"/><circle cx="990" cy="350" r="6" fill="#f59e0b"/><circle cx="1050" cy="400" r="5" fill="#22c55e"/>
+      <g fill="#1b2235"><rect x="890" y="480" width="140" height="110" rx="12"/><rect x="1050" y="480" width="140" height="110" rx="12"/><rect x="890" y="605" width="300" height="110" rx="12"/></g>
+      <text x="910" y="545" fill="#fff" font-size="30" font-weight="800">92%</text>
+      <text x="1070" y="545" fill="#fff" font-size="30" font-weight="800">17</text>
+    </g>
+  </g>
+</svg>
+

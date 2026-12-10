@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="space-bg"></div>
+  <canvas id="stars"></canvas>
+
+  <main class="details-page">
+    <div class="container" id="details"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/background.js"></script>
+  <script>
+    (function () {
+      const root = document.getElementById("details");
+      const id = new URLSearchParams(location.search).get("id");
+      const p = PORTFOLIO.projects.find((x) => x.id === id);
+
+      if (!p) {
+        root.innerHTML = `
+          <div class="not-found hero-in">
+            <h1 class="details-title">Project not found</h1>
+            <a class="btn btn-primary" href="index.html#portfolio">${ICONS.arrowLeft} Back to Portfolio</a>
+          </div>`;
+        return;
+      }
+
+      document.title = `${p.title} | ${PORTFOLIO.firstName} ${PORTFOLIO.lastName}`;
+      const links = [
+        p.demo ? `<a class="btn btn-primary" href="${p.demo}" target="_blank" rel="noopener">Live Demo ${ICONS.external}</a>` : "",
+        p.repo ? `<a class="btn btn-ghost" href="${p.repo}" target="_blank" rel="noopener">${ICONS.github} Source Code</a>` : "",
+      ].join("");
+
+      root.innerHTML = `
+        <div class="details-top hero-in">
+          <a class="btn btn-ghost back-btn" href="index.html#portfolio">${ICONS.arrowLeft} Back</a>
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html#portfolio">Projects</a>
+            ${ICONS.chevron}
+            <span class="current">${escapeHTML(p.title)}</span>
+          </nav>
+        </div>
+
+        <div class="details-grid">
+          <div>
+            <h1 class="details-title hero-in" style="--d:.1s">${escapeHTML(p.title)}</h1>
+            <p class="details-desc hero-in" style="--d:.2s">${escapeHTML(p.description)}</p>
+
+            <h3 class="tech-used-title hero-in" style="--d:.3s">${ICONS.code} Technologies Used</h3>
+            <div class="badges hero-in" style="--d:.4s">
+              ${p.tech.map((t) => `<span class="badge-tech">${techIcon(t)}${escapeHTML(t)}</span>`).join("")}
+            </div>
+            ${links ? `<div class="details-links hero-in" style="--d:.5s">${links}</div>` : ""}
+          </div>
+
+          <div class="details-media hero-in" style="--d:.25s">
+            <div class="details-shot"><img src="${p.image}" alt="${escapeHTML(p.title)} screenshot"></div>
+          </div>
+        </div>`;
+    })();
+  </script>
+</body>
+</html>
+
